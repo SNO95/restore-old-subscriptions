@@ -83,10 +83,10 @@ Age labels are understood in English and Hungarian. To add your language, add th
 
 Issues and pull requests are welcome. The whole extension is two files, `manifest.json` and `content.js`, with no dependencies.
 
-## License
-
 ## Credits
 
 Written with the help of Claude (Anthropic).
+
+## License
 
 [MIT](LICENSE). Do what you like with it.
