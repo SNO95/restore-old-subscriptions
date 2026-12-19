@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Restore old Subscriptions page",
+  "version": "2.1.0",
+  "description": "Shows your YouTube subscriptions as one list sorted by upload time, newest first. No more \"Latest\" and \"Most relevant\" sections.",
+  "author": "SNO95",
+  "homepage_url": "https://github.com/SNO95/restore-old-subscriptions",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "old-subs@SNO95"
+    }
+  }
+}

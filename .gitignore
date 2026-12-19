@@ -1,0 +1,14 @@
+# Packaged builds
+*.zip
+*.xpi
+*.crx
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node (only if you add tooling later)
+node_modules/
