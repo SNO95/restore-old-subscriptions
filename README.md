@@ -85,4 +85,8 @@ Issues and pull requests are welcome. The whole extension is two files, `manifes
 
 ## License
 
+## Credits
+
+Written with the help of Claude (Anthropic).
+
 [MIT](LICENSE). Do what you like with it.
